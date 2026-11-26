@@ -1,0 +1,140 @@
+{
+  "id": "l1_irt",
+  "niveau": "L1",
+  "filiere": "Informatique Réseaux et Télécommunication",
+  "sigle": "IRT",
+  "semestres": [
+    {
+      "numero": 1,
+      "aConfirmer": false,
+      "ues": [
+        {
+          "id": "s1_analyse",
+          "intitule": "Analyse : études des réels et calcul intégral",
+          "credits": 6,
+          "ecus": [
+            { "id": "s1_analyse_reels", "intitule": "Ensemble des réels", "coefficient": 2 },
+            { "id": "s1_analyse_fonctions", "intitule": "Analyse : fonctions réelles d'une variable réelle", "coefficient": 2 },
+            { "id": "s1_analyse_integral", "intitule": "Analyse : calcul intégral et équations différentielles", "coefficient": 2 }
+          ]
+        },
+        {
+          "id": "s1_algebre",
+          "intitule": "Algèbre",
+          "credits": 4,
+          "ecus": [
+            { "id": "s1_algebre_logique", "intitule": "Logique élémentaire et calcul algébrique", "coefficient": 2 },
+            { "id": "s1_algebre_lineaire", "intitule": "Algèbre linéaire", "coefficient": 2 }
+          ]
+        },
+        {
+          "id": "s1_algo",
+          "intitule": "Algorithmique et structures de données",
+          "credits": 6,
+          "ecus": [
+            { "id": "s1_algo_base", "intitule": "Algorithmique de base", "coefficient": 3 },
+            { "id": "s1_algo_structures", "intitule": "Structures de données", "coefficient": 3 }
+          ]
+        },
+        {
+          "id": "s1_langages",
+          "intitule": "Langages de programmation",
+          "credits": 4,
+          "ecus": [
+            { "id": "s1_langages_bureautique", "intitule": "Outils bureautique", "coefficient": 2 },
+            { "id": "s1_langages_c", "intitule": "Introduction au langage C", "coefficient": 2 }
+          ]
+        },
+        {
+          "id": "s1_electronique",
+          "intitule": "Électronique et informatique",
+          "credits": 6,
+          "ecus": [
+            { "id": "s1_electronique_electricite", "intitule": "Électricité générale", "coefficient": 2 },
+            { "id": "s1_electronique_analogique", "intitule": "Électronique analogique", "coefficient": 2 },
+            { "id": "s1_electronique_architecture", "intitule": "Architecture matérielle des ordinateurs", "coefficient": 2 }
+          ]
+        },
+        {
+          "id": "s1_langue",
+          "intitule": "Langue et communication",
+          "credits": 4,
+          "ecus": [
+            { "id": "s1_langue_expression", "intitule": "Techniques d'expression écrite et orale", "coefficient": 2 },
+            { "id": "s1_langue_anglais", "intitule": "Anglais général", "coefficient": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "aConfirmer": true,
+      "ues": [
+        {
+          "id": "s2_analyse_info",
+          "intitule": "Analyse informatique",
+          "credits": 6,
+          "ecus": [
+            { "id": "s2_analyse_info_merise", "intitule": "Merise", "coefficient": 2 },
+            { "id": "s2_analyse_info_bdr", "intitule": "Concepts des bases de données relationnelles", "coefficient": 2 },
+            { "id": "s2_analyse_info_sql", "intitule": "Langage SQL", "coefficient": 2 }
+          ]
+        },
+        {
+          "id": "s2_web",
+          "intitule": "Développement web",
+          "credits": 4,
+          "ecus": [
+            { "id": "s2_web_html", "intitule": "HTML, CSS, JavaScript", "coefficient": 2 },
+            { "id": "s2_web_php", "intitule": "Langages PHP et MySQL", "coefficient": 2 }
+          ]
+        },
+        {
+          "id": "s2_reseaux",
+          "intitule": "Architecture et réseaux informatiques",
+          "credits": 5,
+          "ecus": [
+            { "id": "s2_reseaux_bases", "intitule": "Bases des réseaux informatiques", "coefficient": 3 },
+            { "id": "s2_reseaux_circuits", "intitule": "Circuits logiques programmables", "coefficient": 2 }
+          ]
+        },
+        {
+          "id": "s2_si_os",
+          "intitule": "Systèmes d'information et OS",
+          "credits": 4,
+          "ecus": [
+            { "id": "s2_si_os_si", "intitule": "Introduction aux systèmes d'information d'entreprise", "coefficient": 2 },
+            { "id": "s2_si_os_architecture", "intitule": "Architecture des systèmes d'exploitation", "coefficient": 2 }
+          ]
+        },
+        {
+          "id": "s2_os",
+          "intitule": "Systèmes d'exploitation",
+          "credits": 4,
+          "ecus": [
+            { "id": "s2_os_windows", "intitule": "Système d'exploitation Windows", "coefficient": 2 },
+            { "id": "s2_os_linux", "intitule": "Système d'exploitation Linux", "coefficient": 2 }
+          ]
+        },
+        {
+          "id": "s2_compta_eco",
+          "intitule": "Introduction à la comptabilité et à l'économie",
+          "credits": 4,
+          "ecus": [
+            { "id": "s2_compta_eco_compta", "intitule": "Introduction à la comptabilité", "coefficient": 2 },
+            { "id": "s2_compta_eco_eco", "intitule": "Économie et organisation des entreprises", "coefficient": 2 }
+          ]
+        },
+        {
+          "id": "s2_immersion",
+          "intitule": "Immersion en entreprise",
+          "credits": 3,
+          "ecus": [
+            { "id": "s2_immersion_decouverte", "intitule": "Découverte de l'entreprise", "coefficient": 2 },
+            { "id": "s2_immersion_sorties", "intitule": "Sorties pédagogiques", "coefficient": 1 }
+          ]
+        }
+      ]
+    }
+  ]
+}
